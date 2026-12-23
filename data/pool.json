@@ -1,0 +1,8635 @@
+{
+ "updated": "2026-12-23T14:09:41+00:00",
+ "seasons": [
+  {
+   "season": "2018-19",
+   "year": 2018,
+   "weeks": 17,
+   "members": [
+    "Thad",
+    "Dave",
+    "Jackie",
+    "Zach & Molly",
+    "Brian",
+    "Sarah",
+    "Karen",
+    "Carly",
+    "Rachel",
+    "Andy"
+   ],
+   "picks": [
+    {
+     "pick": 1,
+     "member": "Thad",
+     "team": "Vikings"
+    },
+    {
+     "pick": 2,
+     "member": "Dave",
+     "team": "Patriots"
+    },
+    {
+     "pick": 3,
+     "member": "Jackie",
+     "team": "Eagles"
+    },
+    {
+     "pick": 4,
+     "member": "Zach & Molly",
+     "team": "Rams"
+    },
+    {
+     "pick": 5,
+     "member": "Brian",
+     "team": "Saints"
+    },
+    {
+     "pick": 6,
+     "member": "Sarah",
+     "team": "Falcons"
+    },
+    {
+     "pick": 7,
+     "member": "Karen",
+     "team": "Seahawks"
+    },
+    {
+     "pick": 8,
+     "member": "Carly",
+     "team": "Steelers"
+    },
+    {
+     "pick": 9,
+     "member": "Rachel",
+     "team": "Chiefs"
+    },
+    {
+     "pick": 10,
+     "member": "Andy",
+     "team": "Packers"
+    },
+    {
+     "pick": 11,
+     "member": "Karen",
+     "team": "Titans"
+    },
+    {
+     "pick": 12,
+     "member": "Andy",
+     "team": "Texans"
+    },
+    {
+     "pick": 13,
+     "member": "Jackie",
+     "team": "Jaguars"
+    },
+    {
+     "pick": 14,
+     "member": "Rachel",
+     "team": "Panthers"
+    },
+    {
+     "pick": 15,
+     "member": "Brian",
+     "team": "Chargers"
+    },
+    {
+     "pick": 16,
+     "member": "Dave",
+     "team": "49ers"
+    },
+    {
+     "pick": 17,
+     "member": "Carly",
+     "team": "Giants"
+    },
+    {
+     "pick": 18,
+     "member": "Zach & Molly",
+     "team": "Bengals"
+    },
+    {
+     "pick": 19,
+     "member": "Sarah",
+     "team": "Ravens"
+    },
+    {
+     "pick": 20,
+     "member": "Thad",
+     "team": "Cowboys"
+    },
+    {
+     "pick": 21,
+     "member": "Carly",
+     "team": "Bears"
+    },
+    {
+     "pick": 22,
+     "member": "Sarah",
+     "team": "Cardinals"
+    },
+    {
+     "pick": 23,
+     "member": "Rachel",
+     "team": "Lions"
+    },
+    {
+     "pick": 24,
+     "member": "Andy",
+     "team": "Raiders"
+    },
+    {
+     "pick": 25,
+     "member": "Zach & Molly",
+     "team": "Commanders"
+    },
+    {
+     "pick": 26,
+     "member": "Thad",
+     "team": "Browns"
+    },
+    {
+     "pick": 27,
+     "member": "Brian",
+     "team": "Colts"
+    },
+    {
+     "pick": 28,
+     "member": "Karen",
+     "team": "Buccaneers"
+    },
+    {
+     "pick": 29,
+     "member": "Dave",
+     "team": "Jets"
+    },
+    {
+     "pick": 30,
+     "member": "Jackie",
+     "team": "Broncos"
+    }
+   ],
+   "teams": {
+    "Vikings": {
+     "exp": 10.0,
+     "results": [
+      "W",
+      "T",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Patriots": {
+     "exp": 11.0,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Eagles": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Rams": {
+     "exp": 10.0,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Saints": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Falcons": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Seahawks": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Steelers": {
+     "exp": 10.5,
+     "results": [
+      "T",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Chiefs": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Packers": {
+     "exp": 10.0,
+     "results": [
+      "W",
+      "T",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Titans": {
+     "exp": 8.0,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Texans": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Jaguars": {
+     "exp": 9.0,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Panthers": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Chargers": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "49ers": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Giants": {
+     "exp": 7.0,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Bengals": {
+     "exp": 7.0,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Ravens": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Cowboys": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      null,
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Bears": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Cardinals": {
+     "exp": 6.0,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Lions": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Raiders": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Commanders": {
+     "exp": 7.0,
+     "results": [
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Browns": {
+     "exp": 6.0,
+     "results": [
+      "T",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Colts": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Buccaneers": {
+     "exp": 6.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Jets": {
+     "exp": 6.0,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Broncos": {
+     "exp": 7.0,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Bills": {
+     "exp": 5.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Dolphins": {
+     "exp": 6.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      null,
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    }
+   },
+   "completeWeeks": 17,
+   "oddsSource": "https://www.pro-football-reference.com/years/2018/preseason_odds.htm"
+  },
+  {
+   "season": "2019-20",
+   "year": 2019,
+   "weeks": 17,
+   "members": [
+    "Thad",
+    "Sarah",
+    "Zach & Molly",
+    "Andy",
+    "Jackie",
+    "Rachel",
+    "Carly",
+    "Karen",
+    "Dave",
+    "Brian"
+   ],
+   "picks": [
+    {
+     "pick": 1,
+     "member": "Thad",
+     "team": "Rams"
+    },
+    {
+     "pick": 2,
+     "member": "Sarah",
+     "team": "Saints"
+    },
+    {
+     "pick": 3,
+     "member": "Zach & Molly",
+     "team": "Chiefs"
+    },
+    {
+     "pick": 4,
+     "member": "Andy",
+     "team": "Patriots"
+    },
+    {
+     "pick": 5,
+     "member": "Jackie",
+     "team": "Chargers"
+    },
+    {
+     "pick": 6,
+     "member": "Rachel",
+     "team": "Texans"
+    },
+    {
+     "pick": 7,
+     "member": "Carly",
+     "team": "Eagles"
+    },
+    {
+     "pick": 8,
+     "member": "Karen",
+     "team": "Seahawks"
+    },
+    {
+     "pick": 9,
+     "member": "Dave",
+     "team": "Vikings"
+    },
+    {
+     "pick": 10,
+     "member": "Brian",
+     "team": "Browns"
+    },
+    {
+     "pick": 11,
+     "member": "Carly",
+     "team": "Steelers"
+    },
+    {
+     "pick": 12,
+     "member": "Brian",
+     "team": "Bears"
+    },
+    {
+     "pick": 13,
+     "member": "Zach & Molly",
+     "team": "Falcons"
+    },
+    {
+     "pick": 14,
+     "member": "Dave",
+     "team": "Cowboys"
+    },
+    {
+     "pick": 15,
+     "member": "Jackie",
+     "team": "Packers"
+    },
+    {
+     "pick": 16,
+     "member": "Sarah",
+     "team": "Colts"
+    },
+    {
+     "pick": 17,
+     "member": "Karen",
+     "team": "Panthers"
+    },
+    {
+     "pick": 18,
+     "member": "Andy",
+     "team": "Ravens"
+    },
+    {
+     "pick": 19,
+     "member": "Rachel",
+     "team": "Titans"
+    },
+    {
+     "pick": 20,
+     "member": "Thad",
+     "team": "Jaguars"
+    },
+    {
+     "pick": 21,
+     "member": "Karen",
+     "team": "49ers"
+    },
+    {
+     "pick": 22,
+     "member": "Rachel",
+     "team": "Broncos"
+    },
+    {
+     "pick": 23,
+     "member": "Dave",
+     "team": "Jets"
+    },
+    {
+     "pick": 24,
+     "member": "Brian",
+     "team": "Raiders"
+    },
+    {
+     "pick": 25,
+     "member": "Andy",
+     "team": "Giants"
+    },
+    {
+     "pick": 26,
+     "member": "Thad",
+     "team": "Bills"
+    },
+    {
+     "pick": 27,
+     "member": "Jackie",
+     "team": "Buccaneers"
+    },
+    {
+     "pick": 28,
+     "member": "Carly",
+     "team": "Lions"
+    },
+    {
+     "pick": 29,
+     "member": "Sarah",
+     "team": "Cardinals"
+    },
+    {
+     "pick": 30,
+     "member": "Zach & Molly",
+     "team": "Bengals"
+    }
+   ],
+   "teams": {
+    "Rams": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Saints": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Chiefs": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Patriots": {
+     "exp": 11.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Chargers": {
+     "exp": 10.0,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Texans": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Eagles": {
+     "exp": 10.0,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Seahawks": {
+     "exp": 9.0,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Vikings": {
+     "exp": 9.0,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Browns": {
+     "exp": 9.0,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Steelers": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Bears": {
+     "exp": 9.0,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Falcons": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Cowboys": {
+     "exp": 9.0,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Packers": {
+     "exp": 9.0,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Colts": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Panthers": {
+     "exp": 8.0,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Ravens": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Titans": {
+     "exp": 8.0,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Jaguars": {
+     "exp": 8.0,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "49ers": {
+     "exp": 8.0,
+     "results": [
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Broncos": {
+     "exp": 7.0,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Jets": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Raiders": {
+     "exp": 6.0,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Giants": {
+     "exp": 6.0,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Bills": {
+     "exp": 7.0,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Buccaneers": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Lions": {
+     "exp": 6.5,
+     "results": [
+      "T",
+      "W",
+      "W",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Cardinals": {
+     "exp": 5.0,
+     "results": [
+      "T",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Bengals": {
+     "exp": 6.0,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 11
+    },
+    "Commanders": {
+     "exp": 6.0,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Dolphins": {
+     "exp": 4.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    }
+   },
+   "completeWeeks": 17,
+   "oddsSource": "https://www.pro-football-reference.com/years/2019/preseason_odds.htm"
+  },
+  {
+   "season": "2020-21",
+   "year": 2020,
+   "weeks": 17,
+   "members": [
+    "Thad",
+    "Karen",
+    "Rachel",
+    "Andy",
+    "Molly",
+    "Jackie",
+    "Sarah",
+    "Dave",
+    "Carly",
+    "Zach"
+   ],
+   "picks": [
+    {
+     "pick": 1,
+     "member": "Thad",
+     "team": "Chiefs"
+    },
+    {
+     "pick": 2,
+     "member": "Karen",
+     "team": "Seahawks"
+    },
+    {
+     "pick": 3,
+     "member": "Rachel",
+     "team": "Ravens"
+    },
+    {
+     "pick": 4,
+     "member": "Andy",
+     "team": "Saints"
+    },
+    {
+     "pick": 5,
+     "member": "Molly",
+     "team": "Buccaneers"
+    },
+    {
+     "pick": 6,
+     "member": "Jackie",
+     "team": "49ers"
+    },
+    {
+     "pick": 7,
+     "member": "Sarah",
+     "team": "Cowboys"
+    },
+    {
+     "pick": 8,
+     "member": "Dave",
+     "team": "Bills"
+    },
+    {
+     "pick": 9,
+     "member": "Carly",
+     "team": "Colts"
+    },
+    {
+     "pick": 10,
+     "member": "Zach",
+     "team": "Packers"
+    },
+    {
+     "pick": 11,
+     "member": "Sarah",
+     "team": "Eagles"
+    },
+    {
+     "pick": 12,
+     "member": "Zach",
+     "team": "Titans"
+    },
+    {
+     "pick": 13,
+     "member": "Rachel",
+     "team": "Texans"
+    },
+    {
+     "pick": 14,
+     "member": "Carly",
+     "team": "Vikings"
+    },
+    {
+     "pick": 15,
+     "member": "Molly",
+     "team": "Steelers"
+    },
+    {
+     "pick": 16,
+     "member": "Karen",
+     "team": "Rams"
+    },
+    {
+     "pick": 17,
+     "member": "Dave",
+     "team": "Browns"
+    },
+    {
+     "pick": 18,
+     "member": "Andy",
+     "team": "Patriots"
+    },
+    {
+     "pick": 19,
+     "member": "Jackie",
+     "team": "Broncos"
+    },
+    {
+     "pick": 20,
+     "member": "Thad",
+     "team": "Bears"
+    },
+    {
+     "pick": 21,
+     "member": "Dave",
+     "team": "Falcons"
+    },
+    {
+     "pick": 22,
+     "member": "Jackie",
+     "team": "Jets"
+    },
+    {
+     "pick": 23,
+     "member": "Carly",
+     "team": "Chargers"
+    },
+    {
+     "pick": 24,
+     "member": "Zach",
+     "team": "Cardinals"
+    },
+    {
+     "pick": 25,
+     "member": "Andy",
+     "team": "Raiders"
+    },
+    {
+     "pick": 26,
+     "member": "Thad",
+     "team": "Dolphins"
+    },
+    {
+     "pick": 27,
+     "member": "Molly",
+     "team": "Lions"
+    },
+    {
+     "pick": 28,
+     "member": "Sarah",
+     "team": "Panthers"
+    },
+    {
+     "pick": 29,
+     "member": "Karen",
+     "team": "Commanders"
+    },
+    {
+     "pick": 30,
+     "member": "Rachel",
+     "team": "Giants"
+    }
+   ],
+   "teams": {
+    "Chiefs": {
+     "exp": 11.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Seahawks": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Ravens": {
+     "exp": 11.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Saints": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Buccaneers": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "49ers": {
+     "exp": 10.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Cowboys": {
+     "exp": 10.0,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Bills": {
+     "exp": 9.0,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Colts": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Packers": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Eagles": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "L",
+      "T",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Titans": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Texans": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Vikings": {
+     "exp": 9.0,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Steelers": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Rams": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Browns": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Patriots": {
+     "exp": 9.0,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Broncos": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Bears": {
+     "exp": 8.0,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Falcons": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Jets": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Chargers": {
+     "exp": 8.0,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Cardinals": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Raiders": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Dolphins": {
+     "exp": 6.0,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Lions": {
+     "exp": 7.0,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Panthers": {
+     "exp": 5.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Commanders": {
+     "exp": 5.0,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Giants": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Bengals": {
+     "exp": 5.5,
+     "results": [
+      "L",
+      "L",
+      "T",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 12
+    },
+    "Jaguars": {
+     "exp": 4.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 12
+    }
+   },
+   "completeWeeks": 17,
+   "oddsSource": "https://www.pro-football-reference.com/years/2020/preseason_odds.htm"
+  },
+  {
+   "season": "2021-22",
+   "year": 2021,
+   "weeks": 18,
+   "members": [
+    "Andy",
+    "Karen",
+    "Jackie",
+    "Molly",
+    "Zach",
+    "Rachel",
+    "Thad",
+    "Sarah",
+    "Carly",
+    "Dave"
+   ],
+   "picks": [
+    {
+     "pick": 1,
+     "member": "Andy",
+     "team": "Chiefs"
+    },
+    {
+     "pick": 2,
+     "member": "Karen",
+     "team": "Browns"
+    },
+    {
+     "pick": 3,
+     "member": "Jackie",
+     "team": "Buccaneers"
+    },
+    {
+     "pick": 4,
+     "member": "Molly",
+     "team": "Bills"
+    },
+    {
+     "pick": 5,
+     "member": "Zach",
+     "team": "Rams"
+    },
+    {
+     "pick": 6,
+     "member": "Rachel",
+     "team": "Packers"
+    },
+    {
+     "pick": 7,
+     "member": "Thad",
+     "team": "Ravens"
+    },
+    {
+     "pick": 8,
+     "member": "Sarah",
+     "team": "Titans"
+    },
+    {
+     "pick": 9,
+     "member": "Carly",
+     "team": "Seahawks"
+    },
+    {
+     "pick": 10,
+     "member": "Dave",
+     "team": "Colts"
+    },
+    {
+     "pick": 11,
+     "member": "Thad",
+     "team": "49ers"
+    },
+    {
+     "pick": 12,
+     "member": "Dave",
+     "team": "Cardinals"
+    },
+    {
+     "pick": 13,
+     "member": "Jackie",
+     "team": "Cowboys"
+    },
+    {
+     "pick": 14,
+     "member": "Carly",
+     "team": "Steelers"
+    },
+    {
+     "pick": 15,
+     "member": "Zach",
+     "team": "Chargers"
+    },
+    {
+     "pick": 16,
+     "member": "Karen",
+     "team": "Falcons"
+    },
+    {
+     "pick": 17,
+     "member": "Sarah",
+     "team": "Saints"
+    },
+    {
+     "pick": 18,
+     "member": "Molly",
+     "team": "Patriots"
+    },
+    {
+     "pick": 19,
+     "member": "Rachel",
+     "team": "Dolphins"
+    },
+    {
+     "pick": 20,
+     "member": "Andy",
+     "team": "Vikings"
+    },
+    {
+     "pick": 21,
+     "member": "Sarah",
+     "team": "Bears"
+    },
+    {
+     "pick": 22,
+     "member": "Rachel",
+     "team": "Raiders"
+    },
+    {
+     "pick": 23,
+     "member": "Carly",
+     "team": "Commanders"
+    },
+    {
+     "pick": 24,
+     "member": "Dave",
+     "team": "Panthers"
+    },
+    {
+     "pick": 25,
+     "member": "Molly",
+     "team": "Eagles"
+    },
+    {
+     "pick": 26,
+     "member": "Andy",
+     "team": "Giants"
+    },
+    {
+     "pick": 27,
+     "member": "Zach",
+     "team": "Broncos"
+    },
+    {
+     "pick": 28,
+     "member": "Thad",
+     "team": "Bengals"
+    },
+    {
+     "pick": 29,
+     "member": "Karen",
+     "team": "Jaguars"
+    },
+    {
+     "pick": 30,
+     "member": "Jackie",
+     "team": "Jets"
+    }
+   ],
+   "teams": {
+    "Chiefs": {
+     "exp": 12.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Browns": {
+     "exp": 10.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Buccaneers": {
+     "exp": 12.0,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Bills": {
+     "exp": 11.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Rams": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Packers": {
+     "exp": 10.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Ravens": {
+     "exp": 10.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Titans": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Seahawks": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Colts": {
+     "exp": 9.0,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "49ers": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Cardinals": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Cowboys": {
+     "exp": 9.0,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Steelers": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "T",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Chargers": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Falcons": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Saints": {
+     "exp": 9.0,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Patriots": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Dolphins": {
+     "exp": 9.0,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Vikings": {
+     "exp": 9.0,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Bears": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Raiders": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Panthers": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Eagles": {
+     "exp": 6.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Giants": {
+     "exp": 7.0,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Broncos": {
+     "exp": 9.0,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Bengals": {
+     "exp": 6.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Jaguars": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Jets": {
+     "exp": 6.0,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Lions": {
+     "exp": 4.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "T",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Texans": {
+     "exp": 4.0,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Commanders": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    }
+   },
+   "completeWeeks": 18,
+   "oddsSource": "https://www.pro-football-reference.com/years/2021/preseason_odds.htm"
+  },
+  {
+   "season": "2022-23",
+   "year": 2022,
+   "weeks": 18,
+   "members": [
+    "Jackie",
+    "Karen",
+    "Dave",
+    "Zach",
+    "Rachel",
+    "Sarah",
+    "Carly",
+    "Andy",
+    "Molly",
+    "Thad"
+   ],
+   "picks": [
+    {
+     "pick": 1,
+     "member": "Jackie",
+     "team": "Bills"
+    },
+    {
+     "pick": 2,
+     "member": "Karen",
+     "team": "Rams"
+    },
+    {
+     "pick": 3,
+     "member": "Dave",
+     "team": "Buccaneers"
+    },
+    {
+     "pick": 4,
+     "member": "Zach",
+     "team": "Chargers"
+    },
+    {
+     "pick": 5,
+     "member": "Rachel",
+     "team": "Packers"
+    },
+    {
+     "pick": 6,
+     "member": "Sarah",
+     "team": "Ravens"
+    },
+    {
+     "pick": 7,
+     "member": "Carly",
+     "team": "Chiefs"
+    },
+    {
+     "pick": 8,
+     "member": "Andy",
+     "team": "Eagles"
+    },
+    {
+     "pick": 9,
+     "member": "Molly",
+     "team": "Cowboys"
+    },
+    {
+     "pick": 10,
+     "member": "Thad",
+     "team": "Broncos"
+    },
+    {
+     "pick": 11,
+     "member": "Carly",
+     "team": "Colts"
+    },
+    {
+     "pick": 12,
+     "member": "Thad",
+     "team": "Bengals"
+    },
+    {
+     "pick": 13,
+     "member": "Dave",
+     "team": "Vikings"
+    },
+    {
+     "pick": 14,
+     "member": "Molly",
+     "team": "Titans"
+    },
+    {
+     "pick": 15,
+     "member": "Rachel",
+     "team": "49ers"
+    },
+    {
+     "pick": 16,
+     "member": "Karen",
+     "team": "Dolphins"
+    },
+    {
+     "pick": 17,
+     "member": "Andy",
+     "team": "Saints"
+    },
+    {
+     "pick": 18,
+     "member": "Zach",
+     "team": "Patriots"
+    },
+    {
+     "pick": 19,
+     "member": "Sarah",
+     "team": "Cardinals"
+    },
+    {
+     "pick": 20,
+     "member": "Jackie",
+     "team": "Raiders"
+    },
+    {
+     "pick": 21,
+     "member": "Andy",
+     "team": "Commanders"
+    },
+    {
+     "pick": 22,
+     "member": "Sarah",
+     "team": "Giants"
+    },
+    {
+     "pick": 23,
+     "member": "Molly",
+     "team": "Browns"
+    },
+    {
+     "pick": 24,
+     "member": "Thad",
+     "team": "Steelers"
+    },
+    {
+     "pick": 25,
+     "member": "Zach",
+     "team": "Lions"
+    },
+    {
+     "pick": 26,
+     "member": "Jackie",
+     "team": "Bears"
+    },
+    {
+     "pick": 27,
+     "member": "Rachel",
+     "team": "Jaguars"
+    },
+    {
+     "pick": 28,
+     "member": "Carly",
+     "team": "Panthers"
+    },
+    {
+     "pick": 29,
+     "member": "Karen",
+     "team": "Jets"
+    },
+    {
+     "pick": 30,
+     "member": "Dave",
+     "team": "Seahawks"
+    }
+   ],
+   "teams": {
+    "Bills": {
+     "exp": 11.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Rams": {
+     "exp": 10.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Buccaneers": {
+     "exp": 11.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Chargers": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Packers": {
+     "exp": 10.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Ravens": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Chiefs": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Eagles": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Cowboys": {
+     "exp": 10.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Broncos": {
+     "exp": 10.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Colts": {
+     "exp": 9.5,
+     "results": [
+      "T",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Bengals": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Vikings": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Titans": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "49ers": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Dolphins": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Saints": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Patriots": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Cardinals": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Raiders": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Commanders": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "T",
+      null,
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Giants": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "T",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Browns": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Steelers": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Lions": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Bears": {
+     "exp": 6.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Jaguars": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Panthers": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Jets": {
+     "exp": 5.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Seahawks": {
+     "exp": 5.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Falcons": {
+     "exp": 4.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Texans": {
+     "exp": 4.5,
+     "results": [
+      "T",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    }
+   },
+   "completeWeeks": 18,
+   "oddsSource": "https://www.pro-football-reference.com/years/2022/preseason_odds.htm"
+  },
+  {
+   "season": "2023-24",
+   "year": 2023,
+   "weeks": 18,
+   "members": [
+    "Zach",
+    "Dave",
+    "Jackie",
+    "Thad",
+    "Karen",
+    "Sarah",
+    "Molly",
+    "Andy",
+    "Rachel",
+    "Carly"
+   ],
+   "picks": [
+    {
+     "pick": 1,
+     "member": "Zach",
+     "team": "Chiefs"
+    },
+    {
+     "pick": 2,
+     "member": "Dave",
+     "team": "49ers"
+    },
+    {
+     "pick": 3,
+     "member": "Jackie",
+     "team": "Eagles"
+    },
+    {
+     "pick": 4,
+     "member": "Thad",
+     "team": "Bengals"
+    },
+    {
+     "pick": 5,
+     "member": "Karen",
+     "team": "Jets"
+    },
+    {
+     "pick": 6,
+     "member": "Sarah",
+     "team": "Bills"
+    },
+    {
+     "pick": 7,
+     "member": "Molly",
+     "team": "Cowboys"
+    },
+    {
+     "pick": 8,
+     "member": "Andy",
+     "team": "Lions"
+    },
+    {
+     "pick": 9,
+     "member": "Rachel",
+     "team": "Jaguars"
+    },
+    {
+     "pick": 10,
+     "member": "Carly",
+     "team": "Chargers"
+    },
+    {
+     "pick": 11,
+     "member": "Molly",
+     "team": "Ravens"
+    },
+    {
+     "pick": 12,
+     "member": "Carly",
+     "team": "Seahawks"
+    },
+    {
+     "pick": 13,
+     "member": "Jackie",
+     "team": "Dolphins"
+    },
+    {
+     "pick": 14,
+     "member": "Rachel",
+     "team": "Broncos"
+    },
+    {
+     "pick": 15,
+     "member": "Karen",
+     "team": "Browns"
+    },
+    {
+     "pick": 16,
+     "member": "Dave",
+     "team": "Vikings"
+    },
+    {
+     "pick": 17,
+     "member": "Andy",
+     "team": "Saints"
+    },
+    {
+     "pick": 18,
+     "member": "Thad",
+     "team": "Falcons"
+    },
+    {
+     "pick": 19,
+     "member": "Sarah",
+     "team": "Steelers"
+    },
+    {
+     "pick": 20,
+     "member": "Zach",
+     "team": "Giants"
+    },
+    {
+     "pick": 21,
+     "member": "Andy",
+     "team": "Titans"
+    },
+    {
+     "pick": 22,
+     "member": "Sarah",
+     "team": "Packers"
+    },
+    {
+     "pick": 23,
+     "member": "Rachel",
+     "team": "Patriots"
+    },
+    {
+     "pick": 24,
+     "member": "Carly",
+     "team": "Panthers"
+    },
+    {
+     "pick": 25,
+     "member": "Thad",
+     "team": "Bears"
+    },
+    {
+     "pick": 26,
+     "member": "Zach",
+     "team": "Raiders"
+    },
+    {
+     "pick": 27,
+     "member": "Karen",
+     "team": "Commanders"
+    },
+    {
+     "pick": 28,
+     "member": "Molly",
+     "team": "Colts"
+    },
+    {
+     "pick": 29,
+     "member": "Dave",
+     "team": "Rams"
+    },
+    {
+     "pick": 30,
+     "member": "Jackie",
+     "team": "Buccaneers"
+    }
+   ],
+   "teams": {
+    "Chiefs": {
+     "exp": 11.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "49ers": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Eagles": {
+     "exp": 11.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Bengals": {
+     "exp": 11.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Jets": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Bills": {
+     "exp": 10.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Cowboys": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Lions": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Jaguars": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Chargers": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Ravens": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Seahawks": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Dolphins": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Broncos": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Browns": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Vikings": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Saints": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Falcons": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Steelers": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Giants": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Titans": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Packers": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Patriots": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Panthers": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Bears": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Raiders": {
+     "exp": 6.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Commanders": {
+     "exp": 6.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Colts": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Rams": {
+     "exp": 6.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Buccaneers": {
+     "exp": 6.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Texans": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Cardinals": {
+     "exp": 4.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    }
+   },
+   "completeWeeks": 18,
+   "oddsSource": "https://www.pro-football-reference.com/years/2023/preseason_odds.htm"
+  },
+  {
+   "season": "2024-25",
+   "year": 2024,
+   "weeks": 18,
+   "members": [
+    "Thad",
+    "Zach",
+    "Karen",
+    "Andy",
+    "Jackie",
+    "Rachel",
+    "Molly",
+    "Sarah",
+    "Dave",
+    "Carly"
+   ],
+   "picks": [
+    {
+     "pick": 1,
+     "member": "Thad",
+     "team": "49ers"
+    },
+    {
+     "pick": 2,
+     "member": "Zach",
+     "team": "Chiefs"
+    },
+    {
+     "pick": 3,
+     "member": "Karen",
+     "team": "Ravens"
+    },
+    {
+     "pick": 4,
+     "member": "Andy",
+     "team": "Bengals"
+    },
+    {
+     "pick": 5,
+     "member": "Jackie",
+     "team": "Lions"
+    },
+    {
+     "pick": 6,
+     "member": "Rachel",
+     "team": "Cowboys"
+    },
+    {
+     "pick": 7,
+     "member": "Molly",
+     "team": "Packers"
+    },
+    {
+     "pick": 8,
+     "member": "Sarah",
+     "team": "Texans"
+    },
+    {
+     "pick": 9,
+     "member": "Dave",
+     "team": "Eagles"
+    },
+    {
+     "pick": 10,
+     "member": "Carly",
+     "team": "Bills"
+    },
+    {
+     "pick": 11,
+     "member": "Molly",
+     "team": "Falcons"
+    },
+    {
+     "pick": 12,
+     "member": "Carly",
+     "team": "Rams"
+    },
+    {
+     "pick": 13,
+     "member": "Karen",
+     "team": "Dolphins"
+    },
+    {
+     "pick": 14,
+     "member": "Dave",
+     "team": "Jaguars"
+    },
+    {
+     "pick": 15,
+     "member": "Jackie",
+     "team": "Jets"
+    },
+    {
+     "pick": 16,
+     "member": "Zach",
+     "team": "Chargers"
+    },
+    {
+     "pick": 17,
+     "member": "Sarah",
+     "team": "Browns"
+    },
+    {
+     "pick": 18,
+     "member": "Andy",
+     "team": "Colts"
+    },
+    {
+     "pick": 19,
+     "member": "Rachel",
+     "team": "Steelers"
+    },
+    {
+     "pick": 20,
+     "member": "Thad",
+     "team": "Bears"
+    },
+    {
+     "pick": 21,
+     "member": "Sarah",
+     "team": "Seahawks"
+    },
+    {
+     "pick": 22,
+     "member": "Rachel",
+     "team": "Buccaneers"
+    },
+    {
+     "pick": 23,
+     "member": "Dave",
+     "team": "Vikings"
+    },
+    {
+     "pick": 24,
+     "member": "Carly",
+     "team": "Saints"
+    },
+    {
+     "pick": 25,
+     "member": "Andy",
+     "team": "Titans"
+    },
+    {
+     "pick": 26,
+     "member": "Thad",
+     "team": "Cardinals"
+    },
+    {
+     "pick": 27,
+     "member": "Jackie",
+     "team": "Raiders"
+    },
+    {
+     "pick": 28,
+     "member": "Molly",
+     "team": "Panthers"
+    },
+    {
+     "pick": 29,
+     "member": "Zach",
+     "team": "Broncos"
+    },
+    {
+     "pick": 30,
+     "member": "Karen",
+     "team": "Commanders"
+    }
+   ],
+   "teams": {
+    "49ers": {
+     "exp": 11.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Chiefs": {
+     "exp": 11.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Ravens": {
+     "exp": 10.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Bengals": {
+     "exp": 10.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Lions": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Cowboys": {
+     "exp": 10.0,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Packers": {
+     "exp": 10.0,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Texans": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Eagles": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Bills": {
+     "exp": 10.0,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Falcons": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Rams": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Dolphins": {
+     "exp": 10.0,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Jaguars": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Jets": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Chargers": {
+     "exp": 9.0,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Browns": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Colts": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Steelers": {
+     "exp": 8.0,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Bears": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Seahawks": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Buccaneers": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Vikings": {
+     "exp": 6.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Saints": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Titans": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Cardinals": {
+     "exp": 7.0,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Raiders": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Panthers": {
+     "exp": 5.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Broncos": {
+     "exp": 5.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Commanders": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Giants": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Patriots": {
+     "exp": 4.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    }
+   },
+   "completeWeeks": 18,
+   "oddsSource": "https://www.pro-football-reference.com/years/2024/preseason_odds.htm"
+  },
+  {
+   "season": "2025-26",
+   "year": 2025,
+   "weeks": 18,
+   "members": [
+    "Molly",
+    "Sarah",
+    "Thad",
+    "Rachel",
+    "Carly",
+    "Jackie",
+    "Karen",
+    "Andy",
+    "Dave",
+    "Zach"
+   ],
+   "picks": [
+    {
+     "pick": 1,
+     "member": "Molly",
+     "team": "Bills"
+    },
+    {
+     "pick": 2,
+     "member": "Sarah",
+     "team": "Ravens"
+    },
+    {
+     "pick": 3,
+     "member": "Thad",
+     "team": "Eagles"
+    },
+    {
+     "pick": 4,
+     "member": "Rachel",
+     "team": "Chiefs"
+    },
+    {
+     "pick": 5,
+     "member": "Carly",
+     "team": "Lions"
+    },
+    {
+     "pick": 6,
+     "member": "Jackie",
+     "team": "Commanders"
+    },
+    {
+     "pick": 7,
+     "member": "Karen",
+     "team": "Buccaneers"
+    },
+    {
+     "pick": 8,
+     "member": "Andy",
+     "team": "Broncos"
+    },
+    {
+     "pick": 9,
+     "member": "Dave",
+     "team": "Bengals"
+    },
+    {
+     "pick": 10,
+     "member": "Zach",
+     "team": "49ers"
+    },
+    {
+     "pick": 11,
+     "member": "Karen",
+     "team": "Seahawks"
+    },
+    {
+     "pick": 12,
+     "member": "Zach",
+     "team": "Packers"
+    },
+    {
+     "pick": 13,
+     "member": "Thad",
+     "team": "Chargers"
+    },
+    {
+     "pick": 14,
+     "member": "Dave",
+     "team": "Rams"
+    },
+    {
+     "pick": 15,
+     "member": "Carly",
+     "team": "Vikings"
+    },
+    {
+     "pick": 16,
+     "member": "Sarah",
+     "team": "Texans"
+    },
+    {
+     "pick": 17,
+     "member": "Andy",
+     "team": "Falcons"
+    },
+    {
+     "pick": 18,
+     "member": "Rachel",
+     "team": "Dolphins"
+    },
+    {
+     "pick": 19,
+     "member": "Jackie",
+     "team": "Cardinals"
+    },
+    {
+     "pick": 20,
+     "member": "Molly",
+     "team": "Cowboys"
+    },
+    {
+     "pick": 21,
+     "member": "Andy",
+     "team": "Steelers"
+    },
+    {
+     "pick": 22,
+     "member": "Jackie",
+     "team": "Patriots"
+    },
+    {
+     "pick": 23,
+     "member": "Dave",
+     "team": "Jaguars"
+    },
+    {
+     "pick": 24,
+     "member": "Zach",
+     "team": "Bears"
+    },
+    {
+     "pick": 25,
+     "member": "Rachel",
+     "team": "Panthers"
+    },
+    {
+     "pick": 26,
+     "member": "Molly",
+     "team": "Colts"
+    },
+    {
+     "pick": 27,
+     "member": "Carly",
+     "team": "Jets"
+    },
+    {
+     "pick": 28,
+     "member": "Karen",
+     "team": "Giants"
+    },
+    {
+     "pick": 29,
+     "member": "Sarah",
+     "team": "Raiders"
+    },
+    {
+     "pick": 30,
+     "member": "Thad",
+     "team": "Titans"
+    }
+   ],
+   "teams": {
+    "Bills": {
+     "exp": 12.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Ravens": {
+     "exp": 11.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Eagles": {
+     "exp": 11.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Chiefs": {
+     "exp": 11.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Lions": {
+     "exp": 10.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 17
+    },
+    "Commanders": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Buccaneers": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 18
+    },
+    "Broncos": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Bengals": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "49ers": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Seahawks": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Packers": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "T",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Chargers": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Rams": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Vikings": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Texans": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Falcons": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Dolphins": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 15
+    },
+    "Cardinals": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Cowboys": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "T",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Steelers": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Patriots": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Jaguars": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W"
+     ],
+     "playoff": "in"
+    },
+    "Bears": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Panthers": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "in"
+    },
+    "Colts": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 16
+    },
+    "Jets": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Giants": {
+     "exp": 5.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 12
+    },
+    "Raiders": {
+     "exp": 6.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Titans": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    },
+    "Browns": {
+     "exp": 5.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W"
+     ],
+     "playoff": "out",
+     "elimWeek": 14
+    },
+    "Saints": {
+     "exp": 4.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L"
+     ],
+     "playoff": "out",
+     "elimWeek": 13
+    }
+   },
+   "completeWeeks": 18,
+   "postseason": {
+    "games": [
+     {
+      "round": 1,
+      "teams": {
+       "Rams": 34,
+       "Panthers": 31
+      },
+      "winner": "Rams"
+     },
+     {
+      "round": 1,
+      "teams": {
+       "Packers": 27,
+       "Bears": 31
+      },
+      "winner": "Bears"
+     },
+     {
+      "round": 1,
+      "teams": {
+       "Bills": 27,
+       "Jaguars": 24
+      },
+      "winner": "Bills"
+     },
+     {
+      "round": 1,
+      "teams": {
+       "49ers": 23,
+       "Eagles": 19
+      },
+      "winner": "49ers"
+     },
+     {
+      "round": 1,
+      "teams": {
+       "Chargers": 3,
+       "Patriots": 16
+      },
+      "winner": "Patriots"
+     },
+     {
+      "round": 1,
+      "teams": {
+       "Texans": 30,
+       "Steelers": 6
+      },
+      "winner": "Texans"
+     },
+     {
+      "round": 2,
+      "teams": {
+       "Bills": 30,
+       "Broncos": 33
+      },
+      "winner": "Broncos"
+     },
+     {
+      "round": 2,
+      "teams": {
+       "49ers": 6,
+       "Seahawks": 41
+      },
+      "winner": "Seahawks"
+     },
+     {
+      "round": 2,
+      "teams": {
+       "Texans": 16,
+       "Patriots": 28
+      },
+      "winner": "Patriots"
+     },
+     {
+      "round": 2,
+      "teams": {
+       "Rams": 20,
+       "Bears": 17
+      },
+      "winner": "Rams"
+     },
+     {
+      "round": 3,
+      "teams": {
+       "Patriots": 10,
+       "Broncos": 7
+      },
+      "winner": "Patriots"
+     },
+     {
+      "round": 3,
+      "teams": {
+       "Rams": 27,
+       "Seahawks": 31
+      },
+      "winner": "Seahawks"
+     },
+     {
+      "round": 4,
+      "teams": {
+       "Seahawks": 29,
+       "Patriots": 13
+      },
+      "winner": "Seahawks"
+     }
+    ],
+    "complete": true
+   },
+   "oddsSource": "https://www.pro-football-reference.com/years/2025/preseason_odds.htm"
+  },
+  {
+   "season": "2026-27",
+   "year": 2026,
+   "weeks": 18,
+   "members": [
+    "Jackie",
+    "Sarah",
+    "Andy",
+    "Zach",
+    "Karen",
+    "Carly",
+    "Rachel",
+    "Dave",
+    "Molly",
+    "Thad"
+   ],
+   "picks": [
+    {
+     "pick": 1,
+     "member": "Jackie",
+     "team": "Rams"
+    },
+    {
+     "pick": 2,
+     "member": "Sarah",
+     "team": "Seahawks"
+    },
+    {
+     "pick": 3,
+     "member": "Andy",
+     "team": "Eagles"
+    },
+    {
+     "pick": 4,
+     "member": "Zach",
+     "team": "Ravens"
+    },
+    {
+     "pick": 5,
+     "member": "Karen",
+     "team": "Broncos"
+    },
+    {
+     "pick": 6,
+     "member": "Carly",
+     "team": "Bills"
+    },
+    {
+     "pick": 7,
+     "member": "Rachel",
+     "team": "Patriots"
+    },
+    {
+     "pick": 8,
+     "member": "Dave",
+     "team": "Lions"
+    },
+    {
+     "pick": 9,
+     "member": "Molly",
+     "team": "Chargers"
+    },
+    {
+     "pick": 10,
+     "member": "Thad",
+     "team": "Chiefs"
+    },
+    {
+     "pick": 11,
+     "member": "Rachel",
+     "team": "49ers"
+    },
+    {
+     "pick": 12,
+     "member": "Thad",
+     "team": "Texans"
+    },
+    {
+     "pick": 13,
+     "member": "Andy",
+     "team": "Bengals"
+    },
+    {
+     "pick": 14,
+     "member": "Molly",
+     "team": "Cowboys"
+    },
+    {
+     "pick": 15,
+     "member": "Karen",
+     "team": "Bears"
+    },
+    {
+     "pick": 16,
+     "member": "Sarah",
+     "team": "Packers"
+    },
+    {
+     "pick": 17,
+     "member": "Dave",
+     "team": "Jaguars"
+    },
+    {
+     "pick": 18,
+     "member": "Zach",
+     "team": "Vikings"
+    },
+    {
+     "pick": 19,
+     "member": "Carly",
+     "team": "Buccaneers"
+    },
+    {
+     "pick": 20,
+     "member": "Jackie",
+     "team": "Steelers"
+    },
+    {
+     "pick": 21,
+     "member": "Dave",
+     "team": "Giants"
+    },
+    {
+     "pick": 22,
+     "member": "Carly",
+     "team": "Colts"
+    },
+    {
+     "pick": 23,
+     "member": "Molly",
+     "team": "Falcons"
+    },
+    {
+     "pick": 24,
+     "member": "Thad",
+     "team": "Panthers"
+    },
+    {
+     "pick": 25,
+     "member": "Zach",
+     "team": "Saints"
+    },
+    {
+     "pick": 26,
+     "member": "Jackie",
+     "team": "Commanders"
+    },
+    {
+     "pick": 27,
+     "member": "Karen",
+     "team": "Browns"
+    },
+    {
+     "pick": 28,
+     "member": "Rachel",
+     "team": "Cardinals"
+    },
+    {
+     "pick": 29,
+     "member": "Sarah",
+     "team": "Titans"
+    },
+    {
+     "pick": 30,
+     "member": "Andy",
+     "team": "Jets"
+    }
+   ],
+   "teams": {
+    "Rams": {
+     "exp": 11.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "Seahawks": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "Eagles": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    },
+    "Ravens": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "T",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    },
+    "Broncos": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "Bills": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": "in"
+    },
+    "Patriots": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "W",
+      "L",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "Lions": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "Chargers": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    },
+    "Chiefs": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "49ers": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": "in"
+    },
+    "Texans": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    },
+    "Bengals": {
+     "exp": 10.5,
+     "results": [
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "Cowboys": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    },
+    "Bears": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "Packers": {
+     "exp": 9.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      null,
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "Jaguars": {
+     "exp": 9.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": "in"
+    },
+    "Vikings": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "Buccaneers": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    },
+    "Steelers": {
+     "exp": 8.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "W",
+      null,
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "T",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "Giants": {
+     "exp": 7.5,
+     "results": [
+      "W",
+      "L",
+      "W",
+      "W",
+      "T",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "Colts": {
+     "exp": 8.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    },
+    "Falcons": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    },
+    "Panthers": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": "in"
+    },
+    "Saints": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    },
+    "Commanders": {
+     "exp": 7.5,
+     "results": [
+      "L",
+      "L",
+      "W",
+      "L",
+      "T",
+      "L",
+      null,
+      "W",
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "Browns": {
+     "exp": 5.5,
+     "results": [
+      "L",
+      "W",
+      "W",
+      "W",
+      "L",
+      "W",
+      "W",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "W",
+      "W",
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": null
+    },
+    "Cardinals": {
+     "exp": 3.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    },
+    "Titans": {
+     "exp": 6.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      null,
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    },
+    "Jets": {
+     "exp": 5.5,
+     "results": [
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "W",
+      null,
+      "L",
+      "W",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    },
+    "Raiders": {
+     "exp": 5.5,
+     "results": [
+      "W",
+      "W",
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "W",
+      "L",
+      "L",
+      "L",
+      "W",
+      null,
+      "L",
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    },
+    "Dolphins": {
+     "exp": 3.5,
+     "results": [
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      "W",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      "L",
+      null,
+      null,
+      null
+     ],
+     "playoff": "out"
+    }
+   },
+   "completeWeeks": 15,
+   "oddsSource": "https://www.pro-football-reference.com/years/2026/preseason_odds.htm"
+  }
+ ]
+}
