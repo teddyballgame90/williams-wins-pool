@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:09:41+00:00",
+ "updated": "2026-12-29T03:17:41+00:00",
  "seasons": [
   {
    "season": "2018-19",
@@ -7877,7 +7877,7 @@
       "L",
       "L",
       "W",
-      null,
+      "L",
       null,
       null
      ],
@@ -7901,7 +7901,7 @@
       "W",
       "W",
       "W",
-      null,
+      "W",
       null,
       null
      ],
@@ -7925,7 +7925,7 @@
       "L",
       "L",
       "L",
-      null,
+      "L",
       null,
       null
      ],
@@ -7949,7 +7949,7 @@
       null,
       "L",
       "T",
-      null,
+      "W",
       null,
       null
      ],
@@ -7973,11 +7973,11 @@
       "W",
       "W",
       "W",
-      null,
+      "L",
       null,
       null
      ],
-     "playoff": null
+     "playoff": "in"
     },
     "Bills": {
      "exp": 10.5,
@@ -7997,7 +7997,7 @@
       "L",
       "W",
       "W",
-      null,
+      "W",
       null,
       null
      ],
@@ -8021,7 +8021,7 @@
       "W",
       "L",
       "W",
-      null,
+      "L",
       null,
       null
      ],
@@ -8049,7 +8049,7 @@
       null,
       null
      ],
-     "playoff": null
+     "playoff": "in"
     },
     "Chargers": {
      "exp": 9.5,
@@ -8069,7 +8069,7 @@
       "L",
       "W",
       "L",
-      null,
+      "W",
       null,
       null
      ],
@@ -8093,7 +8093,7 @@
       "W",
       "L",
       "L",
-      null,
+      "W",
       null,
       null
      ],
@@ -8117,7 +8117,7 @@
       "W",
       "W",
       "W",
-      null,
+      "L",
       null,
       null
      ],
@@ -8141,7 +8141,7 @@
       "L",
       "L",
       "L",
-      null,
+      "W",
       null,
       null
      ],
@@ -8165,7 +8165,7 @@
       "L",
       "W",
       "L",
-      null,
+      "W",
       null,
       null
      ],
@@ -8189,7 +8189,7 @@
       "L",
       null,
       "L",
-      null,
+      "L",
       null,
       null
      ],
@@ -8213,11 +8213,11 @@
       "W",
       "W",
       "L",
-      null,
+      "W",
       null,
       null
      ],
-     "playoff": null
+     "playoff": "in"
     },
     "Packers": {
      "exp": 9.5,
@@ -8237,7 +8237,7 @@
       "W",
       "L",
       "W",
-      null,
+      "L",
       null,
       null
      ],
@@ -8261,7 +8261,7 @@
       "L",
       "W",
       "W",
-      null,
+      "W",
       null,
       null
      ],
@@ -8285,7 +8285,7 @@
       "W",
       "W",
       "L",
-      null,
+      "L",
       null,
       null
      ],
@@ -8309,7 +8309,7 @@
       "W",
       "W",
       "L",
-      null,
+      "W",
       null,
       null
      ],
@@ -8333,7 +8333,7 @@
       "W",
       "L",
       "T",
-      null,
+      "L",
       null,
       null
      ],
@@ -8381,7 +8381,7 @@
       null,
       "W",
       "L",
-      null,
+      "L",
       null,
       null
      ],
@@ -8405,7 +8405,7 @@
       "L",
       "L",
       "W",
-      null,
+      "L",
       null,
       null
      ],
@@ -8429,7 +8429,7 @@
       "L",
       "W",
       "W",
-      null,
+      "W",
       null,
       null
      ],
@@ -8453,7 +8453,7 @@
       "L",
       "L",
       "W",
-      null,
+      "W",
       null,
       null
      ],
@@ -8477,7 +8477,7 @@
       "L",
       "W",
       "L",
-      null,
+      "W",
       null,
       null
      ],
@@ -8501,7 +8501,7 @@
       "W",
       "W",
       "L",
-      null,
+      "L",
       null,
       null
      ],
@@ -8525,7 +8525,7 @@
       "W",
       null,
       "L",
-      null,
+      "L",
       null,
       null
      ],
@@ -8549,7 +8549,7 @@
       "W",
       "L",
       "W",
-      null,
+      "L",
       null,
       null
      ],
@@ -8573,7 +8573,7 @@
       null,
       "L",
       "W",
-      null,
+      "W",
       null,
       null
      ],
@@ -8597,7 +8597,7 @@
       null,
       "L",
       "L",
-      null,
+      "W",
       null,
       null
      ],
@@ -8621,7 +8621,7 @@
       "L",
       "L",
       "L",
-      null,
+      "L",
       null,
       null
      ],
