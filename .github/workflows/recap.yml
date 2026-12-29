@@ -1,0 +1,68 @@
+name: Weekly recap draft
+on:
+  schedule:
+    - cron: "23 13 * * 2"   # Tuesday around 7:23am Central
+    - cron: "23 13 * * 3"   # Wednesday retry, in case a game was delayed
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pool-data
+  cancel-in-progress: false
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pull latest scores first
+        run: python scripts/update_scores.py
+      - id: commit
+        run: |
+          if git diff --quiet; then echo "changed=false" >> "$GITHUB_OUTPUT"; else
+            git config user.name "wins-pool-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "Score update before recap" && git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - id: recap
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python scripts/recap.py
+      - name: Email the draft (as a GitHub issue)
+        if: steps.recap.outputs.ready == 'true'
+        env:
+          KEY: ${{ steps.recap.outputs.key }}
+          WEEK: ${{ steps.recap.outputs.week }}
+          TITLE: ${{ steps.recap.outputs.title }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          gh label create recap-draft --color 0E8A16 --description "Weekly recap draft" --force
+          gh label create publish --color FF5A1F --description "Add to post this recap to the site" --force
+          if gh issue list --state all --label recap-draft --limit 100 --json body --jq '.[].body' | grep -q "recap:$KEY "; then
+            echo "A draft for $KEY already exists."; exit 0
+          fi
+          {
+            echo "@$OWNER your week $WEEK recap draft is ready."
+            echo
+            echo "**To post it:** edit this issue (title or text) if you like, then add the label **publish**. To skip this week, close the issue."
+            echo
+            echo "<!-- recap:$KEY -->"
+            echo "<!-- recap starts below -->"
+            echo
+            cat recap_draft.md
+          } > body.md
+          gh issue create --title "Recap draft: $TITLE" --body-file body.md --label recap-draft
+  deploy:
+    needs: draft
+    if: needs.draft.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy.yml
