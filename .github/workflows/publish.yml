@@ -1,0 +1,35 @@
+name: Post approved recap
+on:
+  issues:
+    types: [labeled]
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pool-data
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.event.label.name == 'publish'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/publish_recap.py
+      - run: |
+          git config user.name "wins-pool-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Post recap from issue #${{ github.event.issue.number }}"
+          git push
+          gh issue close ${{ github.event.issue.number }} --comment "Posted to the site."
+  deploy:
+    needs: publish
+    uses: ./.github/workflows/deploy.yml
