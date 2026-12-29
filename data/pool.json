@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:17:41+00:00",
+ "updated": "2026-12-29T11:57:11+00:00",
  "seasons": [
   {
    "season": "2018-19",
@@ -8045,7 +8045,7 @@
       "W",
       "W",
       "W",
-      null,
+      "W",
       null,
       null
      ],
@@ -8357,7 +8357,7 @@
       "L",
       "L",
       "W",
-      null,
+      "L",
       null,
       null
      ],
@@ -8628,7 +8628,7 @@
      "playoff": "out"
     }
    },
-   "completeWeeks": 15,
+   "completeWeeks": 16,
    "oddsSource": "https://www.pro-football-reference.com/years/2026/preseason_odds.htm"
   }
  ]
