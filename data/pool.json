@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:57:11+00:00",
+ "updated": "2027-01-01T11:54:26+00:00",
  "seasons": [
   {
    "season": "2018-19",
@@ -7950,7 +7950,7 @@
       "L",
       "T",
       "W",
-      null,
+      "L",
       null
      ],
      "playoff": "out"
@@ -8166,10 +8166,10 @@
       "W",
       "L",
       "W",
-      null,
+      "W",
       null
      ],
-     "playoff": null
+     "playoff": "in"
     },
     "Cowboys": {
      "exp": 9.5,
